@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Example - UI Generator</title>
+  <link rel="stylesheet" href="example-styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Additional styles specific to this example with dark theme */
+    :root {
+      --primary-color: #BB86FC;
+      --secondary-color: #03DAC6;
+      --accent-color: #CF6679;
+      --background-color: #121212;
+      --text-color: #E1E1E1;
+      --border-radius: 8px;
+      --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+      --font-family: 'Inter', sans-serif;
+    }
+    
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--background-color);
+      color: var(--text-color);
+    }
+    
+    .dashboard-container {
+      display: flex;
+      min-height: 100vh;
+    }
+    
+    .sidebar {
+      width: 250px;
+      background-color: #1e1e1e;
+      padding: 20px;
+    }
+    
+    .main-content {
+      flex: 1;
+      padding: 20px;
+    }
+    
+    .card {
+      background-color: #1e1e1e;
+      border: 1px solid #333;
+    }
+    
+    .table th {
+      background-color: #1e1e1e;
+      color: var(--text-color);
+    }
+    
+    .table td {
+      border-bottom: 1px solid #333;
+    }
+    
+    .chart-container {
+      background-color: #1e1e1e;
+      border-radius: var(--border-radius);
+      padding: 20px;
+      margin-top: 30px;
+    }
+    
+    .chart-placeholder {
+      height: 300px;
+      background: linear-gradient(135deg, #1e1e1e 25%, #2d2d2d 25%, #2d2d2d 50%, #1e1e1e 50%, #1e1e1e 75%, #2d2d2d 75%, #2d2d2d 100%);
+      background-size: 20px 20px;
+      border-radius: var(--border-radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #666;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="dashboard-container">
+    <aside class="sidebar animate-slideRight timing-medium delay-100">
+      <div class="logo">
+        <h2>Dashboard</h2>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#" class="active">Dashboard</a></li>
+          <li><a href="#">Analytics</a></li>
+          <li><a href="#">Reports</a></li>
+          <li><a href="#">Users</a></li>
+          <li><a href="#">Settings</a></li>
+        </ul>
+      </nav>
+    </aside>
+    
+    <div class="main-content">
+      <header class="dashboard-header animate-slideDown timing-medium delay-200">
+        <h1>Dashboard Overview</h1>
+        <div class="user-profile">
+          <img src="https://source.unsplash.com/random/100x100/?portrait" alt="User" class="profile-image">
+          <span class="username">John Doe</span>
+        </div>
+      </header>
+      
+      <div class="stats-container">
+        <div class="card stat-card animate-zoomIn timing-medium delay-300">
+          <div class="card-body">
+            <h3 class="stat-title">Total Users</h3>
+            <p class="stat-value">1,254</p>
+            <p class="stat-change positive">+12% from last month</p>
+          </div>
+        </div>
+        
+        <div class="card stat-card animate-zoomIn timing-medium delay-400">
+          <div class="card-body">
+            <h3 class="stat-title">Revenue</h3>
+            <p class="stat-value">$34,567</p>
+            <p class="stat-change positive">+8% from last month</p>
+          </div>
+        </div>
+        
+        <div class="card stat-card animate-zoomIn timing-medium delay-500">
+          <div class="card-body">
+            <h3 class="stat-title">Active Projects</h3>
+            <p class="stat-value">42</p>
+            <p class="stat-change negative">-3% from last month</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="chart-container animate-fadeIn timing-medium delay-600">
+        <h2>Performance Analytics</h2>
+        <div class="chart-placeholder">
+          Chart visualization would appear here
+        </div>
+      </div>
+      
+      <div class="table-container animate-fadeIn timing-medium delay-700">
+        <h2>Recent Activities</h2>
+        <div class="table-responsive">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Activity</th>
+                <th>Date</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Alice Smith</td>
+                <td>Created new project</td>
+                <td>2025-08-27</td>
+                <td>Completed</td>
+              </tr>
+              <tr>
+                <td>Bob Johnson</td>
+                <td>Updated profile</td>
+                <td>2025-08-26</td>
+                <td>Completed</td>
+              </tr>
+              <tr>
+                <td>Carol Williams</td>
+                <td>Submitted report</td>
+                <td>2025-08-25</td>
+                <td>Pending</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="example-script.js"></script>
+</body>
+</html>

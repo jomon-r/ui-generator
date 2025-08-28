@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page Example - UI Generator</title>
+  <link rel="stylesheet" href="example-styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Additional styles specific to this example */
+    body {
+      background-color: #f5f8fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    
+    .login-container {
+      max-width: 400px;
+      width: 100%;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+    }
+    
+    .alert {
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: var(--border-radius);
+    }
+    
+    .alert-success {
+      background-color: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+    
+    .form-footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 14px;
+    }
+    
+    .form-footer a {
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+    
+    .form-footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container animate-fadeIn timing-medium delay-0">
+    <header class="header animate-slideDown timing-medium delay-200">
+      <h1>Welcome Back User</h1>
+      <p>Please sign in to continue using our service</p>
+    </header>
+    
+    <form class="form animate-fadeIn timing-medium delay-300">
+      <div class="form-group">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" id="email" name="email" class="form-control" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="password" class="form-label">Password</label>
+        <input type="password" id="password" name="password" class="form-control" required>
+      </div>
+      
+      <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+        <div>
+          <input type="checkbox" id="remember" name="remember">
+          <label for="remember">Remember me</label>
+        </div>
+        <a href="#" style="font-size: 14px;">Forgot password?</a>
+      </div>
+      
+      <button type="submit" class="btn btn-primary animate-zoomIn timing-fast delay-400" style="width: 100%;">Login</button>
+      
+      <div class="form-footer">
+        <p>Don't have an account? <a href="#">Sign up</a></p>
+      </div>
+    </form>
+  </div>
+  
+  <script src="example-script.js"></script>
+</body>
+</html>
